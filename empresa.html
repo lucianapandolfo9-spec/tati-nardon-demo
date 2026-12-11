@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="Tati Nardon: saúde inteira pelo movimento, pra sua vida e pra sua empresa.">
+<title>Pra sua empresa, Tati Nardon</title>
+<link rel="icon" href="img/icone.svg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="demo">
+<header class="topo"><div class="box">
+<a href="index.html" class="marca"><img src="img/logo.svg" alt="Tati Nardon, início" width="173" height="40"></a>
+<nav aria-label="Principal"><a href="vida.html">Pra sua vida</a><a href="empresa.html" aria-current="page">Pra sua empresa</a></nav>
+</div></header>
+<main>
+
+<section class="capa">
+<video src="videos/porta-empresa.mp4" poster="videos/porta-empresa.jpg" muted playsinline autoplay loop aria-hidden="true"></video><span class="gravar"><b>Gravar 2</b> Tati falando com uma equipe</span>
+<div class="box"><h1>Sua equipe em movimento.</h1>
+<div class="acoes"><a class="botao" href="#proposta">Pedir proposta</a><a class="botao claro" href="#temas">Ver os temas</a></div></div>
+</section>
+
+<section class="quem">
+<div class="tela"><video src="videos/vsl.mp4" poster="videos/vsl.jpg" muted playsinline controls preload="none" aria-hidden="true"></video><span class="gravar"><b>Gravar 5</b> vídeo de venda: formação, especialização e impacto, 2 a 3 minutos</span></div>
+</section>
+
+<section class="coral" id="temas"><div class="box">
+<h2>Escolha o tema</h2>
+<div class="temas"><fieldset><legend class="so-leitor">Temas de palestra</legend><label class="tema"><input type="radio" name="tema" id="t1" checked><span>Movimento na rotina</span></label><label class="tema"><input type="radio" name="tema" id="t2"><span>Ficar sentado</span></label><label class="tema"><input type="radio" name="tema" id="t3"><span>Estresse e corpo</span></label><label class="tema"><input type="radio" name="tema" id="t4"><span>Sono e energia</span></label><label class="tema"><input type="radio" name="tema" id="t5"><span>Chegar bem aos 70</span></label></fieldset><div><div class="detalhe" id="d1"><p>Como encaixar pausas ativas num dia cheio de reunião.</p><button class="botao" type="button" data-tema="Movimento na rotina">Incluir na proposta</button></div><div class="detalhe" id="d2"><p>O que o corpo sente depois de horas na cadeira e o que fazer.</p><button class="botao" type="button" data-tema="Ficar sentado">Incluir na proposta</button></div><div class="detalhe" id="d3"><p>Onde a tensão aparece e como aliviar durante o expediente.</p><button class="botao" type="button" data-tema="Estresse e corpo">Incluir na proposta</button></div><div class="detalhe" id="d4"><p>O que a noite mal dormida tira do dia seguinte.</p><button class="botao" type="button" data-tema="Sono e energia">Incluir na proposta</button></div><div class="detalhe" id="d5"><p>O cuidado de hoje como investimento na vida lá na frente.</p><button class="botao" type="button" data-tema="Chegar bem aos 70">Incluir na proposta</button></div></div></div>
+<p class="nota">Temas sugeridos, a Tati define os finais.</p>
+</div></section>
+
+<section id="proposta"><div class="box estreita">
+<h2>Pedir proposta</h2>
+<form id="form-empresa">
+<label>Seu nome<input name="nome" autocomplete="name" required></label>
+<label>Empresa<input name="empresa" autocomplete="organization" required></label>
+<label>Tamanho da equipe<select name="equipe" required><option value="">Escolha</option><option>Até 20 pessoas</option><option>21 a 50</option><option>51 a 200</option><option>Mais de 200</option></select></label>
+<label>Temas de interesse<input name="temas" id="temas-escolhidos" placeholder="Escolha acima ou escreva"></label>
+<label>WhatsApp com DDD<input name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" pattern="[0-9 ()+-]{10,}" required></label>
+<div class="acoes"><button class="botao" type="submit">Enviar pedido</button><a class="botao claro" href="https://wa.me/5519982007670?text=Ol%C3%A1%2C%20Tati!%20Quero%20saber%20das%20palestras%20para%20a%20minha%20empresa.">Chamar no WhatsApp</a></div>
+</form>
+<div id="resultado" class="resultado" role="status" hidden></div>
+<p class="nota">Ao enviar, o WhatsApp abre com o seu pedido pronto.</p>
+</div></section>
+</main>
+<footer class="rodape"><div class="box">
+<img src="img/logo-escuro.svg" alt="Tati Nardon" width="207" height="48">
+<nav aria-label="Rodapé"><a href="vida.html">Pra sua vida</a><a href="empresa.html" aria-current="page">Pra sua empresa</a></nav>
+<address><a href="https://wa.me/5519982007670">WhatsApp (19) 98200-7670</a><a href="mailto:tatianinardon@gmail.com">tatianinardon@gmail.com</a></address>
+<p>Versão de demonstração. Imagens de banco gratuito (Pexels), textos e preços provisórios.</p>
+</div></footer>
+<script src="app.js"></script>
+</body>
+</html>

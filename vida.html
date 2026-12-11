@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="Tati Nardon: saúde inteira pelo movimento, pra sua vida e pra sua empresa.">
+<title>Pra sua vida, Tati Nardon</title>
+<link rel="icon" href="img/icone.svg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="demo">
+<header class="topo"><div class="box">
+<a href="index.html" class="marca"><img src="img/logo.svg" alt="Tati Nardon, início" width="173" height="40"></a>
+<nav aria-label="Principal"><a href="vida.html" aria-current="page">Pra sua vida</a><a href="empresa.html">Pra sua empresa</a></nav>
+</div></header>
+<main>
+
+<section class="capa">
+<video src="videos/como.mp4" poster="videos/como.jpg" muted playsinline autoplay loop aria-hidden="true"></video><span class="gravar"><b>Gravar 4</b> como é um treino com a Tati, do começo ao fim</span>
+<div class="box"><h1>Seu corpo foi feito pra se mexer.</h1>
+<div class="acoes"><a class="botao" href="#quiz">Descubra seu plano</a><a class="botao claro" href="#planos">Ver os planos</a></div></div>
+</section>
+
+<section class="azul" id="planos"><div class="box">
+<h2>Como você quer treinar?</h2>
+<fieldset class="abas"><legend class="so-leitor">Escolha o formato</legend><label class="aba"><input type="radio" name="plano" id="p-ebook" value="ebook"><span>Sozinho</span></label><label class="aba"><input type="radio" name="plano" id="p-semanal" value="semanal" checked><span>Com acompanhamento</span></label><label class="aba"><input type="radio" name="plano" id="p-grupo" value="grupo"><span>Em grupo</span></label><label class="aba"><input type="radio" name="plano" id="p-presencial" value="presencial"><span>Presencial</span></label></fieldset>
+<article class="painel" id="plano-ebook"><div><h3>E-book</h3><p>Pra começar no seu ritmo.</p><ul><li>Para ler no celular</li><li>Exercícios explicados</li><li>Sem mensalidade</li></ul></div><div class="compra"><p><strong>R$ 29</strong> uma vez<br><small>valor de exemplo</small></p><button class="botao" type="button" data-aviso="Pagamento entra na próxima fase">Quero este</button></div></article><article class="painel" id="plano-semanal"><div><h3>Acompanhamento semanal</h3><p>Online, com ajuste toda semana.</p><ul><li>Ficha no app, com vídeos</li><li>Ajuste toda semana</li><li>Conversa direto comigo</li></ul></div><div class="compra"><p><strong>R$ 297</strong> por mês<br><small>valor de exemplo</small></p><button class="botao" type="button" data-aviso="Pagamento entra na próxima fase">Quero este</button></div></article><article class="painel" id="plano-grupo"><div><h3>Mentoria em grupo</h3><p>Um encontro por mês, de 15 a 20 pessoas.</p><ul><li>Encontro mensal</li><li>Troca com o grupo</li><li>Meta do mês</li></ul></div><div class="compra"><p><strong>R$ 147</strong> por mês<br><small>valor de exemplo</small></p><button class="botao" type="button" data-aviso="Pagamento entra na próxima fase">Quero este</button></div></article><article class="painel" id="plano-presencial"><div><h3>Presencial</h3><p>Treino comigo, lado a lado.</p><ul><li>Treino acompanhado</li><li>Correção na hora</li><li>Ficha no app</li></ul></div><div class="compra"><p><strong>R$ 600</strong> por mês<br><small>valor de exemplo</small></p><button class="botao" type="button" data-aviso="Pagamento entra na próxima fase">Quero este</button></div></article>
+</div></section>
+
+<section class="coral" id="quiz"><div class="box estreita">
+<h2>Descubra seu plano</h2>
+<progress id="andamento" max="5" value="1" hidden>Pergunta 1 de 5</progress>
+<form id="form-quiz">
+<fieldset class="passo"><legend>O que você quer agora?</legend><label class="opcao"><input type="radio" name="objetivo" value="comecar" required> Começar a me mexer</label><label class="opcao"><input type="radio" name="objetivo" value="voltar" required> Voltar depois de um tempo</label><label class="opcao"><input type="radio" name="objetivo" value="evoluir" required> Melhorar o que já faço</label><label class="opcao"><input type="radio" name="objetivo" value="longe" required> Chegar bem aos 70</label></fieldset>
+<fieldset class="passo"><legend>Como prefere treinar?</legend><label class="opcao"><input type="radio" name="onde" value="online" required> Online</label><label class="opcao"><input type="radio" name="onde" value="presencial" required> Presencial</label><label class="opcao"><input type="radio" name="onde" value="tanto" required> Tanto faz</label></fieldset>
+<fieldset class="passo"><legend>Quantos dias por semana você consegue?</legend><label class="opcao"><input type="radio" name="dias" value="2" required> 1 ou 2</label><label class="opcao"><input type="radio" name="dias" value="3" required> 3</label><label class="opcao"><input type="radio" name="dias" value="4" required> 4 ou mais</label></fieldset>
+<fieldset class="passo"><legend>O que mais te ajuda a continuar?</legend><label class="opcao"><input type="radio" name="apoio" value="perto" required> Alguém acompanhando de perto</label><label class="opcao"><input type="radio" name="apoio" value="grupo" required> Fazer parte de um grupo</label><label class="opcao"><input type="radio" name="apoio" value="sozinho" required> Seguir no meu ritmo</label></fieldset>
+<fieldset class="passo"><legend>Pra onde mando o resultado?</legend>
+<label>Nome<input name="nome" autocomplete="name" required></label>
+<label>E-mail<input name="email" type="email" autocomplete="email" required></label>
+<label>WhatsApp com DDD<input name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" pattern="[0-9 ()+-]{10,}" required></label>
+<label class="opcao"><input type="checkbox" name="aceite" required> Aceito receber o contato da Tati.</label>
+</fieldset>
+<div class="acoes"><button class="botao claro" type="button" id="voltar" hidden>Voltar</button><button class="botao" type="submit" id="seguir">Ver meu plano</button></div>
+</form>
+<div id="resultado" class="resultado" role="status" hidden></div>
+<p class="nota">Demonstração: nada é enviado nem salvo.</p>
+</div></section>
+</main>
+<footer class="rodape"><div class="box">
+<img src="img/logo-escuro.svg" alt="Tati Nardon" width="207" height="48">
+<nav aria-label="Rodapé"><a href="vida.html" aria-current="page">Pra sua vida</a><a href="empresa.html">Pra sua empresa</a></nav>
+<address><a href="https://wa.me/5519982007670">WhatsApp (19) 98200-7670</a><a href="mailto:tatianinardon@gmail.com">tatianinardon@gmail.com</a></address>
+<p>Versão de demonstração. Imagens de banco gratuito (Pexels), textos e preços provisórios.</p>
+</div></footer>
+<script src="app.js"></script>
+</body>
+</html>
